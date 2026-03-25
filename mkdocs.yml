@@ -1,0 +1,64 @@
+site_name: E-Bike Reverse Engineering
+site_url: https://example.com/
+site_description: Documentation for reverse engineered Klever and Stromer speed pedelecs.
+site_author: Engineering Team
+
+# Navigation Structure
+nav:
+  - Home: index.md
+  - Klever:
+      - 'BMS Internals': klever/bms.md
+      - 'Motor Controller (ESC)': klever/esc.md
+      - 'Display & HMI': klever/display.md
+  - Stromer:
+      - 'BMS Internals': stromer/bms.md
+      - 'Motor Controller (ESC)': stromer/esc.md
+      - 'Display & HMI': stromer/display.md
+  - Hardware Tools:
+      - 'Bluetooth Logging Dongle': tools/dongle.md
+
+# Material Theme Configuration
+theme:
+  name: material
+  custom_dir: overrides
+  # Zensical 'classic' variant preserves the Material for MkDocs look
+  variant: classic
+  language: en
+  palette:
+    # Dark Mode (Default)
+    - scheme: slate
+      primary: teal
+      accent: lime
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+    # Light Mode
+    - scheme: default
+      primary: teal
+      accent: purple
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.expand
+    - content.code.copy
+    - content.tabs.link
+
+# Extensions for technical documentation
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - tables
+  - attr_list
+
