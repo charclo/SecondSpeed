@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+      <url>
+        <loc>https://example.com/</loc>
+      </url>
+      <url>
+        <loc>https://example.com/klever/bms/</loc>
+      </url>
+      <url>
+        <loc>https://example.com/klever/esc/</loc>
+      </url>
+      <url>
+        <loc>https://example.com/klever/display/</loc>
+      </url>
+      <url>
+        <loc>https://example.com/stromer/bms/</loc>
+      </url>
+      <url>
+        <loc>https://example.com/stromer/esc/</loc>
+      </url>
+      <url>
+        <loc>https://example.com/stromer/display/</loc>
+      </url>
+      <url>
+        <loc>https://example.com/tools/dongle/</loc>
+      </url>
+</urlset>
